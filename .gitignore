@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/raw/riot/matches/*.json
+data/processed/*.pt
+data/processed/*.json
+outputs/
